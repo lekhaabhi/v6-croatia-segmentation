@@ -1,0 +1,8 @@
+{
+  "name": "croatia-oct-segmentation",
+  "description": "Croatia OCT retinal layer segmentation (EDA + U-Net training + evaluation) packaged for vantage6.",
+  "image": "raru123/v6-croatia-segmentation:latest",
+  "type": "algorithm",
+  "version": "0.1.0",
+  "entrypoint": "python /app/croatia/train.py"
+}

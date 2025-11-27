@@ -1,0 +1,44 @@
+{
+  "name": "croatia-oct-segmentation",
+  "image": "raru123/v6-croatia-segmentation:latest",
+  "description": "Run the Croatia OCT segmentation pipeline (EDA, U-Net training, evaluation) on local OCT data in a vantage6 node.",
+  "version": "0.1.0",
+  "written_for_vantage6_version": "4.13",
+  "data_partitioning_type": "horizontal",
+  "code_url": "https://github.com/lekhaabhi/croatia-oct-segmentation",
+  "documentation_url": "https://github.com/lekhaabhi/croatia-oct-segmentation#readme",
+  "functions": [
+    {
+      "name": "train",
+      "description": "Run full Croatia OCT segmentation (EDA + training + evaluation) on local data.",
+      "input": [
+        {
+          "name": "data_dir",
+          "type": "string",
+          "default": "/mnt/data"
+        },
+        {
+          "name": "output_dir",
+          "type": "string",
+          "default": "/mnt/data/output"
+        },
+        {
+          "name": "img_size",
+          "type": "number",
+          "default": 512
+        },
+        {
+          "name": "epochs",
+          "type": "number",
+          "default": 40
+        },
+        {
+          "name": "batch_size",
+          "type": "number",
+          "default": 8
+        }
+      ],
+      "output": []
+    }
+  ]
+}

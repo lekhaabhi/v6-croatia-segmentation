@@ -1,0 +1,14 @@
+data_path: /mnt/data
+patients_root: 24 patient
+raw_subpath: raw/labeled
+mask_subpath: mask/number
+output_path: /mnt/data/output
+num_patients: 24
+batch_size: 16
+epochs: 20
+learning_rate: 0.001
+model: unet
+path_to_cropped_images: /mnt/data/croatia_patients_cropped
+input_size:
+- 512
+- 512
